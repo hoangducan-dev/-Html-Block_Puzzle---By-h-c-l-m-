@@ -1,2 +1,2 @@
-# Tựa game được làm từ html , chạy riêng từng file js,.. Game bỏ qua hình ảnh máu me . Sản phẩm gốc đã được sửa lại bởi Học là mê
-                # Học là mê
+Tựa Game được làm bởi học là mê,không có chi tiết máu me (Bạo lực) ![Game làm bởi Học là Mê](https://cdn.phototourl.com/anon/2026-12-20-42e44a4b-f530-4110-886d-21c060deb404.png)
+# Học là mê
